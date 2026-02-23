@@ -1,0 +1,242 @@
+[
+  {
+    "id": "svc_001",
+    "title": "Basic Home Cleaning",
+    "description": "General cleaning for living room, bedroom, and kitchen.",
+    "price": 1999,
+    "duration": 120,
+    "image": "https://example.com/basic.jpg",
+    "rating": 4.5,
+    "includedServices": ["Dusting", "Mopping"],
+    "reviews": [
+      {"userName": "Ali", "rating": 5, "comment": "Excellent work!", "date": "2026-02-01"},
+      {"userName": "Sara", "rating": 4, "comment": "Good service", "date": "2026-02-03"}
+    ]
+  },
+  {
+    "id": "svc_002",
+    "title": "Deep Cleaning",
+    "description": "Intensive cleaning for entire house including hidden areas.",
+    "price": 4999,
+    "duration": 300,
+    "image": "https://example.com/deep.jpg",
+    "rating": 4.8,
+    "includedServices": ["Wall Cleaning", "Fan Cleaning", "Floor Scrubbing"],
+    "reviews": [
+      {"userName": "Ahmed", "rating": 5, "comment": "Worth the money!", "date": "2026-01-25"}
+    ]
+  },
+  {
+    "id": "svc_003",
+    "title": "Kitchen Deep Cleaning",
+    "description": "Complete kitchen degreasing and sanitation.",
+    "price": 2999,
+    "duration": 180,
+    "image": "https://example.com/kitchen.jpg",
+    "rating": 4.6,
+    "includedServices": ["Cabinet Cleaning", "Chimney Cleaning"],
+    "reviews": [
+      {"userName": "Hina", "rating": 5, "comment": "Kitchen looks new!", "date": "2026-02-05"}
+    ]
+  },
+  {
+    "id": "svc_004",
+    "title": "Bathroom Cleaning",
+    "description": "Sanitization and descaling of bathroom.",
+    "price": 1499,
+    "duration": 90,
+    "image": "https://example.com/bathroom.jpg",
+    "rating": 4.4,
+    "includedServices": ["Toilet Cleaning", "Tile Scrubbing", "Mirror Cleaning"],
+    "reviews": []
+  },
+  {
+    "id": "svc_005",
+    "title": "Sofa Cleaning",
+    "description": "Steam cleaning for fabric sofas.",
+    "price": 1799,
+    "duration": 100,
+    "image": "https://example.com/sofa.jpg",
+    "rating": 4.7,
+    "includedServices": ["Steam Wash", "Stain Removal"],
+    "reviews": []
+  },
+  {
+    "id": "svc_006",
+    "title": "Carpet Cleaning",
+    "description": "Deep carpet shampoo and vacuum.",
+    "price": 1599,
+    "duration": 90,
+    "image": "https://example.com/carpet.jpg",
+    "rating": 4.3,
+    "includedServices": ["Vacuuming", "Shampoo Wash"],
+    "reviews": []
+  },
+  {
+    "id": "svc_007",
+    "title": "Office Cleaning",
+    "description": "Full office cleaning service.",
+    "price": 6999,
+    "duration": 360,
+    "image": "https://example.com/office.jpg",
+    "rating": 4.6,
+    "includedServices": ["Desk Cleaning", "Glass Cleaning", "Floor Mopping"],
+    "reviews": []
+  },
+  {
+    "id": "svc_008",
+    "title": "Move-in Cleaning",
+    "description": "Cleaning before shifting to new home.",
+    "price": 3999,
+    "duration": 240,
+    "image": "https://example.com/movein.jpg",
+    "rating": 4.9,
+    "includedServices": ["Full Dusting", "Bathroom Sanitization"],
+    "reviews": []
+  },
+  {
+    "id": "svc_009",
+    "title": "Move-out Cleaning",
+    "description": "Cleaning before handing over property.",
+    "price": 3999,
+    "duration": 240,
+    "image": "https://example.com/moveout.jpg",
+    "rating": 4.5,
+    "includedServices": ["Floor Scrubbing", "Kitchen Cleaning"],
+    "reviews": []
+  },
+  {
+    "id": "svc_010",
+    "title": "Window Cleaning",
+    "description": "Interior and exterior window washing.",
+    "price": 1299,
+    "duration": 80,
+    "image": "https://example.com/window.jpg",
+    "rating": 4.2,
+    "includedServices": ["Glass Cleaning", "Frame Wiping"],
+    "reviews": []
+  },
+
+  {
+    "id": "svc_011",
+    "title": "AC Cleaning Service",
+    "description": "Complete AC indoor and outdoor unit cleaning.",
+    "price": 2499,
+    "duration": 120,
+    "image": "https://example.com/ac.jpg",
+    "rating": 4.6,
+    "includedServices": ["Filter Cleaning", "Coil Wash", "Gas Check"],
+    "reviews": [
+      {"userName": "Usman", "rating": 5, "comment": "Cooling improved a lot!", "date": "2026-02-02"}
+    ]
+  },
+  {
+    "id": "svc_012",
+    "title": "Water Tank Cleaning",
+    "description": "Underground and overhead water tank cleaning.",
+    "price": 3499,
+    "duration": 180,
+    "image": "https://example.com/tank.jpg",
+    "rating": 4.4,
+    "includedServices": ["Sludge Removal", "Pressure Wash"],
+    "reviews": [
+      {"userName": "Nida", "rating": 4, "comment": "Professional team", "date": "2026-01-29"}
+    ]
+  },
+  {
+    "id": "svc_013",
+    "title": "Curtain Cleaning",
+    "description": "Steam wash and stain removal for curtains.",
+    "price": 1899,
+    "duration": 100,
+    "image": "https://example.com/curtain.jpg",
+    "rating": 4.3,
+    "includedServices": ["Steam Wash", "Deodorizing"],
+    "reviews": []
+  },
+  {
+    "id": "svc_014",
+    "title": "Mattress Cleaning",
+    "description": "Deep mattress sanitization and dust mite removal.",
+    "price": 1599,
+    "duration": 90,
+    "image": "https://example.com/mattress.jpg",
+    "rating": 4.7,
+    "includedServices": ["Vacuuming", "Steam Sanitization", "Stain Treatment"],
+    "reviews": [
+      {"userName": "Areeba", "rating": 5, "comment": "Very hygienic service", "date": "2026-02-06"}
+    ]
+  },
+  {
+    "id": "svc_015",
+    "title": "Balcony Cleaning",
+    "description": "Complete balcony washing and railing cleaning.",
+    "price": 1399,
+    "duration": 80,
+    "image": "https://example.com/balcony.jpg",
+    "rating": 4.2,
+    "includedServices": ["Floor Wash", "Railing Cleaning"],
+    "reviews": []
+  },
+  {
+    "id": "svc_016",
+    "title": "Post Construction Cleaning",
+    "description": "Heavy-duty cleaning after renovation or construction.",
+    "price": 7999,
+    "duration": 420,
+    "image": "https://example.com/construction.jpg",
+    "rating": 4.8,
+    "includedServices": ["Debris Removal", "Floor Scrubbing", "Glass Cleaning"],
+    "reviews": [
+      {"userName": "Farhan", "rating": 5, "comment": "House looked brand new!", "date": "2026-01-20"}
+    ]
+  },
+  {
+    "id": "svc_017",
+    "title": "Garage Cleaning",
+    "description": "Dust removal and floor washing for garage areas.",
+    "price": 1999,
+    "duration": 120,
+    "image": "https://example.com/garage.jpg",
+    "rating": 4.1,
+    "includedServices": ["Dust Removal", "Floor Pressure Wash"],
+    "reviews": []
+  },
+  {
+    "id": "svc_018",
+    "title": "Disinfection Service",
+    "description": "Complete home sanitization using safe chemicals.",
+    "price": 2999,
+    "duration": 150,
+    "image": "https://example.com/disinfection.jpg",
+    "rating": 4.9,
+    "includedServices": ["Surface Spray", "Fogging Treatment", "Door Handle Sanitization"],
+    "reviews": [
+      {"userName": "Imran", "rating": 5, "comment": "Felt very safe after service", "date": "2026-02-08"}
+    ]
+  },
+  {
+    "id": "svc_019",
+    "title": "Ironing Service",
+    "description": "Professional ironing for clothes at home.",
+    "price": 999,
+    "duration": 60,
+    "image": "https://example.com/ironing.jpg",
+    "rating": 4.0,
+    "includedServices": ["Shirt Ironing", "Pants Ironing"],
+    "reviews": []
+  },
+  {
+    "id": "svc_020",
+    "title": "Pet Area Cleaning",
+    "description": "Deep cleaning of pet rooms and cages.",
+    "price": 2199,
+    "duration": 140,
+    "image": "https://example.com/pet.jpg",
+    "rating": 4.6,
+    "includedServices": ["Odor Removal", "Surface Disinfection", "Waste Cleaning"],
+    "reviews": [
+      {"userName": "Zoya", "rating": 5, "comment": "No more bad smell!", "date": "2026-02-09"}
+    ]
+  }
+]
