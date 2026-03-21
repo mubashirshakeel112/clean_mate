@@ -8,6 +8,7 @@ import 'package:clean_mate/widgets/custom_app_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:intl/intl.dart';
+import 'package:shimmer/shimmer.dart';
 
 class BookingsView extends StatefulWidget {
   static const String id = '/bookings_view';
@@ -38,6 +39,46 @@ class _BookingsViewState extends State<BookingsView> {
           Expanded(
             child: BlocBuilder<BookingBloc, BookingState>(
               builder: (context, state) {
+                if (state.status == BookingStatus.loading) {
+                  return ListView(
+                    padding: EdgeInsets.symmetric(horizontal: 20),
+                    children: List.generate(10, (index) {
+                      return Padding(
+                        padding: const EdgeInsets.only(top: 20),
+                        child: Shimmer.fromColors(
+                          baseColor: Colors.grey.shade300,
+                          highlightColor: Colors.grey.shade100,
+                          child: Row(
+                            children: [
+                              Container(
+                                width: 100,
+                                height: 100,
+                                color: AppColors.white,
+                              ),
+                              SizedBox(width: 15),
+                              Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Container(
+                                    width: 200,
+                                    height: 20,
+                                    color: AppColors.white,
+                                  ),
+                                  SizedBox(height: 8),
+                                  Container(
+                                    width: 150,
+                                    height: 20,
+                                    color: AppColors.white,
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                        ),
+                      );
+                    }),
+                  );
+                }
                 return state.bookings.isEmpty
                     ? Center(
                         child: Text(

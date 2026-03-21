@@ -9,6 +9,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:shimmer/shimmer.dart';
 
 class FavouritesView extends StatefulWidget {
   static const String routeName = '/favourites_view';
@@ -36,6 +37,46 @@ class _FavouritesViewState extends State<FavouritesView> {
           Expanded(
             child: BlocBuilder<FavouritesBloc, FavouritesState>(
               builder: (context, state) {
+                if (state.status == FavouritesStatus.loading) {
+                  return ListView(
+                    padding: EdgeInsets.symmetric(horizontal: 20),
+                    children: List.generate(10, (index) {
+                      return Padding(
+                        padding: const EdgeInsets.only(top: 20),
+                        child: Shimmer.fromColors(
+                          baseColor: Colors.grey.shade300,
+                          highlightColor: Colors.grey.shade100,
+                          child: Row(
+                            children: [
+                              Container(
+                                width: 100,
+                                height: 100,
+                                color: AppColors.white,
+                              ),
+                              SizedBox(width: 15),
+                              Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Container(
+                                    width: 200,
+                                    height: 20,
+                                    color: AppColors.white,
+                                  ),
+                                  SizedBox(height: 8),
+                                  Container(
+                                    width: 150,
+                                    height: 20,
+                                    color: AppColors.white,
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                        ),
+                      );
+                    }),
+                  );
+                }
                 return state.favourites.isEmpty
                     ? Center(
                         child: Text(

@@ -18,7 +18,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
 
 class HomeView extends StatefulWidget {
-  static const String id = 'customer_home_view';
+  static const String id = '/home_view';
 
   const HomeView({super.key});
 
@@ -45,7 +45,7 @@ class _HomeViewState extends State<HomeView> {
   @override
   void initState() {
     super.initState();
-    _pageController = PageController(viewportFraction: 0.6);
+    _pageController = PageController(viewportFraction: 0.55);
     _pageController.addListener(() {
       setState(() {
         _currentPage = _pageController.page ?? 0;
