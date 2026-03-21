@@ -25,6 +25,9 @@ jobs:
           channel: 'stable'
           architecture: x64
 
+      - name: Create .env file
+        run: echo "${{ secrets.ENV_FILE }}" > .env
+
       - run: flutter build apk --release --split-per-abi
       - run: |
           flutter build ios --no-codesign
